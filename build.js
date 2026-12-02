@@ -282,6 +282,7 @@ function renderLayout({ title, desc, canonicalUrl, ogType = 'website', published
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(desc)}">
   <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="KmsH4rmH7NdW7yJZnudstvthe92m6euBN3ReO6nGZ6c" />
   <link rel="canonical" href="${esc(canonicalUrl)}">
   <link rel="alternate" type="application/rss+xml" title="${esc(SITE_NAME)} RSS" href="${SITE_URL}/rss.xml">
   <link rel="alternate" type="text/plain" title="LLM Context" href="${SITE_URL}/llms.txt">
