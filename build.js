@@ -542,6 +542,13 @@ function main() {
     'utf8'
   );
 
+  // 7. IndexNow 인증 키 파일 (tykim3493.github.io/kr-3dprint-guide/4f8b2e91c7d34a65b0e8192a5c7d3e10.txt)
+  fs.writeFileSync(
+    path.join(rootDir, '4f8b2e91c7d34a65b0e8192a5c7d3e10.txt'),
+    '4f8b2e91c7d34a65b0e8192a5c7d3e10',
+    'utf8'
+  );
+
   console.log(`Built ${sorted.length} posts into ${rootDir}`);
 }
 
