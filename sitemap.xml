@@ -6,6 +6,18 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://tykim3493.github.io/kr-3dprint-guide/posts/korea-3d-printing-agency-fdm-sla-checklists-and-maker-community-guide.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tykim3493.github.io/kr-3dprint-guide/posts/korea-3d-printing-community-qna-and-prototype-prep-guide.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tykim3493.github.io/kr-3dprint-guide/posts/korea-krw-stl-files-28-models-web-3d-viewer-guide.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>

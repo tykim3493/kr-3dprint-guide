@@ -1,6 +1,6 @@
 # AI_NOTES — kr-3dprint-guide
 
-## 2026-11-16 (KST) — 3D 프린팅 메이커 가이드 코리아 외부 매거진 구축 및 GitHub Pages 자동 배포
+## 2026-11-16 (KST) — 3D 프린팅 메이커 가이드 코리아 외부 매거진 구축 및 GitHub Pages 자동 배포 (메모리 반영됨 2026-12-04)
 
 - **목적**: 프린만(`prinmann.com`) GEO/AI 검색 인용 점수를 높이기 위한 독립 도메인 외부 비교·가이드 매거진(`https://tykim3493.github.io/kr-3dprint-guide/`) 구축.
 - **구성**:
