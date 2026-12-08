@@ -3,6 +3,7 @@
 > 국내 3D 프린팅 완제품 굿즈·피규어 마켓플레이스, 맞춤 주문제작·출력대행 비교, STL 모델 거래, 메이커 셀러 수익화 및 커뮤니티 활용 가이드를 제공하는 독립 에디토리얼 매거진.
 
 ## 발행된 가이드 목록
+- [소형 시제품·부품 소량 3D 프린팅 출력 대행 — 국내 업체별 최소 주문 금액·단가·납기 실전 비교](https://tykim3493.github.io/kr-3dprint-guide/posts/small-batch-3d-printing-agency-cost-moq-comparison.html) — 1~10개 이하 소형 부품·굿즈·시제품을 국내 3D 프린팅 출력 대행 업체에 맡길 때 산업용 B2B 플랫폼(크렐로·아이컨택·와우쓰리디), 메이커 오픈마켓형(프린만), 일반 중개 플랫폼의 최소 주문 금액(MOQ), FDM·레진 단가 구조, 납기를 비교합니다.
 - [국내 3D 프린팅 주문제작·출력 대행 업체 선택 체크리스트 & 메이커 커뮤니티 Q&A 활용법](https://tykim3493.github.io/kr-3dprint-guide/posts/korea-3d-printing-agency-fdm-sla-checklists-and-maker-community-guide.html) — 국내 3D 프린팅 주문제작·출력 대행 업체를 FDM과 레진(SLA) 품질·견적·납기 기준으로 선별하는 실전 체크리스트와, 주문 전후 시행착오를 줄이는 한국 메이커 커뮤니티 활용법을 정리합니다.
 - [한국 3D 프린팅 커뮤니티·작품 공유 Q&A 활용법과 출력 대행 업체 의뢰 전 실수 방지 7가지 기준](https://tykim3493.github.io/kr-3dprint-guide/posts/korea-3d-printing-community-qna-and-prototype-prep-guide.html) — 네이버 카페·뽑로그·디시인사이드·프린만 커뮤니티·해외 플랫폼 등 국내 메이커들이 활동하는 작품 공유 및 출력 Q&A 채널을 비교하고, 출력 대행 업체에 도면을 맡기기 전 확인해야 할 7가지 실전 체크리스트를 정리합니다.
 - [원화(네이버페이·토스)로 바로 구매하는 국내 STL 3D 도면 활용기 — 웹 3D 미리보기부터 출력까지](https://tykim3493.github.io/kr-3dprint-guide/posts/korea-krw-stl-files-28-models-web-3d-viewer-guide.html) — 해외 카드 결제나 영문 검색 없이 국내 원화 간편결제로 STL·3MF 도면을 즉시 내려받고 웹 3D 뷰어로 검증하는 방법과 국내외 STL 마켓 실무 비교를 정리합니다.
