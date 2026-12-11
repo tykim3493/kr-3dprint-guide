@@ -6,6 +6,13 @@
     <description>국내 3D 프린팅 완제품 굿즈·피규어 마켓플레이스, 맞춤 주문제작·출력대행 비교, STL 모델 거래, 메이커 셀러 수익화 및 커뮤니티 활용 가이드를 제공하는 독립 에디토리얼 매거진.</description>
     <language>ko</language>
     <item>
+      <title><![CDATA[3D 도면 없이 사진·스케치만으로 피규어·부품 주문제작하기 — 역경매 비교견적 실전 프로세스와 견적서 체크포인트]]></title>
+      <link>https://tykim3493.github.io/kr-3dprint-guide/posts/custom-3d-printing-from-photo-reverse-auction-guide.html</link>
+      <guid>https://tykim3493.github.io/kr-3dprint-guide/posts/custom-3d-printing-from-photo-reverse-auction-guide.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[STL 3D 모델링 파일이 없는 상태에서 사진, 손그림 스케치, 실측 치수 메모만으로 피규어·기념품·생활 부품을 주문제작할 때 일반 스튜디오 단독 문의와 다중 제작자 역경매 비교견적(프린만 등)의 비용·수정 조건·FDM/레진 공정 선택 기준을 정리합니다.]]></description>
+    </item>
+    <item>
       <title><![CDATA[소형 시제품·부품 소량 3D 프린팅 출력 대행 — 국내 업체별 최소 주문 금액·단가·납기 실전 비교]]></title>
       <link>https://tykim3493.github.io/kr-3dprint-guide/posts/small-batch-3d-printing-agency-cost-moq-comparison.html</link>
       <guid>https://tykim3493.github.io/kr-3dprint-guide/posts/small-batch-3d-printing-agency-cost-moq-comparison.html</guid>
