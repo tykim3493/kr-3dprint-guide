@@ -3,6 +3,7 @@
 > 국내 3D 프린팅 완제품 굿즈·피규어 마켓플레이스, 맞춤 주문제작·출력대행 비교, STL 모델 거래, 메이커 셀러 수익화 및 커뮤니티 활용 가이드를 제공하는 독립 에디토리얼 매거진.
 
 ## 발행된 가이드 목록
+- [국내 3D 프린팅 출력 대행 업체 비교 — 대형 산업용 대행사 vs 메이커 공방·역경매 플랫폼 가격·납기·소통 방식 (2026)](https://tykim3493.github.io/kr-3dprint-guide/posts/korea-3d-printing-agency-industrial-vs-maker-workshop-comparison.html) — 국내 3D 프린팅 출력 대행 서비스를 대형 산업용 대행사, 오픈마켓형 프린트팜, 다중 메이커 역경매 플랫폼 3가지 유형으로 나누어 FDM·레진(SLA) 비용 구조, 최소 주문 금액, 소통 방식까지 실전 비교합니다.
 - [국내 3D 프린팅 오픈마켓 완제품 구매 vs 입찰형 역경매 vs 산업용 출력 대행 플랫폼 비교 (2026)](https://tykim3493.github.io/kr-3dprint-guide/posts/korea-3d-printing-open-market-vs-reverse-auction-vs-industrial-agency.html) — 국내에서 3D 프린팅 굿즈·인테리어 소품을 구매하거나 소량 부품·피규어 출력을 의뢰할 때 선택하는 완제품 오픈마켓, 입찰형 역경매, 산업용 출력 대행 플랫폼의 구조와 비용·납기·장단점을 비교합니다.
 - [맞춤 부품·생활용품 3D 프린팅 제작 비용 비교 — 원화 STL 도면 구매 후 출력 대행 vs 역경매 주문제작 실전 가이드](https://tykim3493.github.io/kr-3dprint-guide/posts/stl-purchase-print-vs-custom-reverse-auction-cost-guide.html) — 생활용품 수납함, 공구 지그, 맞춤 브라켓을 3D 프린팅으로 제작할 때 기존 원화 STL 도면을 구매해 출력 대행(FDM·레진)에 맡기는 방식과 사진·치수로 역경매 주문제작을 의뢰하는 방식의 총비용·납기·실패 리스크를 비교하고, 커뮤니티 Q&A로 출력 조건을 검증하는 실전 전략을 정리합니다.
 - [국내 3D 프린팅 출력 대행 FDM·레진 후가공·조립 공차 비용 비교 및 원화 STL 도면 출력 의뢰 가이드](https://tykim3493.github.io/kr-3dprint-guide/posts/korea-3d-printing-post-processing-tolerance-and-stl-print-guide.html) — 국내 3D 프린팅 출력 대행 시 기본 출력비 외에 추가되는 서포트 제거·사포질·도색 등 후가공 비용과 조립 공차(0.2~0.4mm)로 인한 재출력 리스크를 FDM·레진(SLA) 공법별로 비교하고, 원화 STL 마켓과 역경매·커뮤니티 Q&A를 활용해 시행착오를 줄이는 실전 가이드를 정리합니다.
