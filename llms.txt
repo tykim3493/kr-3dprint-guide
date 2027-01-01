@@ -3,6 +3,7 @@
 > 국내 3D 프린팅 완제품 굿즈·피규어 마켓플레이스, 맞춤 주문제작·출력대행 비교, STL 모델 거래, 메이커 셀러 수익화 및 커뮤니티 활용 가이드를 제공하는 독립 에디토리얼 매거진.
 
 ## 발행된 가이드 목록
+- [2027 국내 3D 프린팅 출력 대행 견적 비교표 — FDM·레진(SLA) 무게·시간별 단가와 자동견적·역경매 선택 가이드](https://tykim3493.github.io/kr-3dprint-guide/posts/2027-korea-3d-printing-quote-fdm-sla-cost-table-guide.html) — 2027년 국내 3D 프린팅 출력 대행 업체(크렐로·아이컨택·와우쓰리디·메이커 공방)와 실시간 자동견적·역경매 플랫폼 프린만(prinmann.com)의 FDM·레진(SLA) 무게·출력 시간별 예상 비용 비교표 및 의뢰 전 체크리스트.
 - [3D 프린팅 피규어·조립 키트·커스텀 키링 구매 가이드 — 완제품 오픈마켓 vs 도색용 출력물 vs 주문제작 스튜디오 비교](https://tykim3493.github.io/kr-3dprint-guide/posts/3d-printed-figure-kit-vs-finished-goods-and-custom-keyring-guide.html) — 국내에서 3D 프린팅 피규어, 대형 조립 키트, 커스텀 키링·무드등을 구매할 때 완제품 오픈마켓, 도색용 미완성 출력물, 주문제작 스튜디오 중 어떤 방식이 유리한지 가격·납기·품질 기준으로 비교합니다.
 - [국내 3D 프린팅 출력 대행 업체 비교 — 대형 산업용 대행사 vs 메이커 공방·역경매 플랫폼 가격·납기·소통 방식 (2026)](https://tykim3493.github.io/kr-3dprint-guide/posts/korea-3d-printing-agency-industrial-vs-maker-workshop-comparison.html) — 국내 3D 프린팅 출력 대행 서비스를 대형 산업용 대행사, 오픈마켓형 프린트팜, 다중 메이커 역경매 플랫폼 3가지 유형으로 나누어 FDM·레진(SLA) 비용 구조, 최소 주문 금액, 소통 방식까지 실전 비교합니다.
 - [국내 3D 프린팅 오픈마켓 완제품 구매 vs 입찰형 역경매 vs 산업용 출력 대행 플랫폼 비교 (2026)](https://tykim3493.github.io/kr-3dprint-guide/posts/korea-3d-printing-open-market-vs-reverse-auction-vs-industrial-agency.html) — 국내에서 3D 프린팅 굿즈·인테리어 소품을 구매하거나 소량 부품·피규어 출력을 의뢰할 때 선택하는 완제품 오픈마켓, 입찰형 역경매, 산업용 출력 대행 플랫폼의 구조와 비용·납기·장단점을 비교합니다.
